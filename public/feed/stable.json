@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "version": "0.20.0",
+  "platform": "windows-x86_64",
+  "game": {
+    "url": "https://github.com/Art0wed/Sector07-Releases/releases/download/v0.20.0/Sector07-Update20-Windows-x64.zip",
+    "bytes": 1098273170,
+    "sha256": "54768218ecef7dd6c2dc9ea8ee0c5ea9778b25a4ca2471353656059bc4fc917d",
+    "exe": "Sector07.exe"
+  },
+  "newsId": "update-20"
+}
