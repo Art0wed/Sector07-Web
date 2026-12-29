@@ -1,0 +1,6 @@
+* text=auto
+public/feed/stable.json -text
+public/feed/stable.json.sig -text
+*.mp4 binary
+*.webp binary
+*.ttf binary
