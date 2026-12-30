@@ -11,7 +11,7 @@
     "button": "Скачать лаунчер"
   },
   "launcher": {
-    "accent": "#ff7474",
+    "accent": "#ff9352",
     "background": "#373e49",
     "cover": "media/team.webp",
     "brightness": 125,
