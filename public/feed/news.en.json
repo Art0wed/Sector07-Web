@@ -3,8 +3,8 @@
   "items": [
     {
       "id": "update-20",
-      "date": "2026-12-29",
       "title": "Update 20",
+      "date": "2026-12-29",
       "summary": "Private rooms and weapon swaps",
       "body": "Start a duel or team up against bots. A room holds two to five people including the host.\n\nOn the same network open Play → With friends → Local network. Create a room and share the invite code privately. When your friends pick a side and confirm they're ready, choose a map and start the match.\n\nPress G to drop a weapon. A teammate can look at it and press E to pick it up with its current skin and ammo. The old weapon drops if the slot was full. Your inventory choices stay intact.",
       "image": "media/team.webp",
@@ -12,8 +12,8 @@
     },
     {
       "id": "bunker-07",
-      "date": "2026-12-28",
       "title": "Bunker 07",
+      "date": "2026-12-28",
       "summary": "Close quarters underground",
       "body": "Look for the concrete gate marked 07. Beyond it, narrow corridors open into industrial halls crisscrossed with pipes.\n\nUse doors and lights to change the space. If the pickup prompt is visible by a door, pressing E picks up the weapon first.\n\nUpdate 20 syncs the doors and lights between players.",
       "image": "media/news.webp",
@@ -21,8 +21,8 @@
     },
     {
       "id": "skins",
-      "date": "2026-12-28",
       "title": "Weapon skins",
+      "date": "2026-12-28",
       "summary": "A separate finish for each weapon",
       "body": "Choose from 24 weapons and 50 finishes. Use Desert Ranger on your AK and Caramel Apple on the M416.\n\nSelect a weapon and a finish in your inventory and apply the skin. The showcase control changes the weapon held by the operator on the main menu.\n\nPress B at spawn. Equipment is free in Team Deathmatch. Demolition uses credits. Press 1 for your primary or 2 for your pistol.",
       "image": "media/skins.webp",
