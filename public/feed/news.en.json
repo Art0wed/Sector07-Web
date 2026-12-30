@@ -2,6 +2,15 @@
   "schema": 1,
   "items": [
     {
+      "id": "post-my9rfohn",
+      "title": "Russian Village",
+      "date": "2026-12-30",
+      "summary": "New map",
+      "body": "Our fourth map, Russian Village, takes you to a forgotten village deep in the forest.",
+      "image": "media/hero.webp",
+      "url": "#news/post-my9rfohn"
+    },
+    {
       "id": "update-20",
       "title": "Update 20",
       "date": "2026-12-29",

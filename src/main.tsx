@@ -556,6 +556,7 @@ function App() {
           </a>
           <a href="#friends">{t.team}</a>
           <a href="#faq">FAQ</a>
+          <a href="?studio=1">Studio</a>
           <a href="#download">{available ? t.download : t.install}</a>
           <a aria-label={t.top} href="#home">
             <ArrowUp />
@@ -620,4 +621,8 @@ function App() {
   )
 }
 
-createRoot(document.getElementById('root')!).render(<App />)
+const root = createRoot(document.getElementById('root')!)
+if (new URLSearchParams(location.search).get('studio') === '1') {
+  import('./Studio').then(({ Studio }) => root.render(<Studio />))
+    .catch(() => { location.replace(location.pathname) })
+} else root.render(<App />)
