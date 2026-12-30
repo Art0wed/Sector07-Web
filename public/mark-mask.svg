@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 54">
+<defs><mask id="cut"><path fill="white" d="M15 0h81L81 54H0z"/>
+<g fill="black" transform="translate(30 12) skewX(-17)">
+<path fill-rule="evenodd" d="M6 0h10q6 0 6 6v18q0 6-6 6H6q-6 0-6-6V6q0-6 6-6Zm3 6q-1 0-1 2v14q0 2 1 2h4q1 0 1-2V8q0-2-1-2Z"/>
+<path d="M24 0h21v6L34 30h-9L37 7H24Z"/></g></mask></defs><rect width="96" height="54" fill="white" mask="url(#cut)"/></svg>

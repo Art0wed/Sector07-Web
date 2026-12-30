@@ -37,6 +37,21 @@ type Release = {
 }
 declare const __RELEASE__: Release | null
 declare const __LOCAL_SIZE__: number
+declare const __PRESENTATION__: {
+  accent: string
+  background: string
+  cover: string
+  tagline: string
+  brightness: number
+  angled: boolean
+  banner: string
+  button: string
+}
+const design = __PRESENTATION__
+const style = document.documentElement.style
+style.setProperty('--yellow', design.accent)
+style.setProperty('--ink', design.background)
+document.documentElement.classList.toggle('square-buttons', !design.angled)
 const release = __RELEASE__
 const localSize = __LOCAL_SIZE__
 const base = import.meta.env.BASE_URL
@@ -93,7 +108,12 @@ function Header({ lang, setLang, t }: { lang: Lang; setLang: (lang: Lang) => voi
           aria-label={'SECTOR 07 — ' + t.nav[0]}
           onClick={() => setPanel(null)}
         >
-          <img src={base + 'mark.svg'} alt="07" />
+          <span
+            className="brand-mark"
+            role="img"
+            aria-label="07"
+            style={{ maskImage: 'url(' + base + 'mark-mask.svg)' }}
+          />
         </a>
         <button
           ref={toggle}
@@ -408,7 +428,8 @@ function App() {
       return 'ru'
     }
   })
-  const t = text[lang]
+  const t: Labels =
+    lang === 'ru' ? { ...text.ru, tagline: design.tagline, launcher: design.button } : text.en
   const [items, setItems] = useState<News>('pending')
   const [attempt, retry] = useState(0)
   const [hash, setHash] = useState(location.hash)
@@ -497,9 +518,16 @@ function App() {
       <Header lang={lang} setLang={setLang} t={t} />
       <main>
         <section id="home" className="hero">
-          <img className="hero-art" src={media('hero')} alt="" fetchPriority="high" />
+          <img
+            className="hero-art"
+            src={base + design.cover}
+            style={{ filter: 'brightness(' + design.brightness + '%)' }}
+            alt=""
+            fetchPriority="high"
+          />
           <div className="wrap">
             <div className="hero-copy">
+              {lang === 'ru' && design.banner && <div className="studio-banner">{design.banner}</div>}
               <h1 aria-label="SECTOR 07">
                 <Wordmark />
               </h1>

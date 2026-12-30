@@ -225,7 +225,7 @@ footer a:hover,
 .hero:after {
   content: '';
   background:
-    linear-gradient(0deg, #0c0e11 0%, transparent 12%),
+    linear-gradient(0deg, var(--ink) 0%, transparent 12%),
     linear-gradient(90deg, #090b0e52 0%, #090b0e20 44%, transparent 62%);
 }
 .hero .wrap {
@@ -313,7 +313,7 @@ footer a:hover,
   background: var(--yellow);
 }
 .action.yellow:hover:before {
-  background: #ffdf47;
+  background: color-mix(in srgb, var(--yellow) 80%, white);
 }
 .actions .yellow {
   min-width: 43%;
@@ -768,4 +768,46 @@ dialog h2 {
 }
 .cinema p a {
   white-space: nowrap;
+}
+
+/* Sector 07 Studio */
+.brand-mark {
+  display: block;
+  width: 100%;
+  aspect-ratio: 96/54;
+  background: var(--yellow);
+  mask-size: contain;
+  mask-repeat: no-repeat;
+}
+.square-buttons .action:before,
+.square-buttons .action:after,
+.square-buttons .action span {
+  transform: none !important;
+}
+.studio-banner {
+  font: 500 clamp(13px, 1.3vw, 20px)/1.4 var(--display);
+  color: var(--yellow);
+  margin: 0 0 1.15em;
+  border-left: 3px solid;
+  padding-left: 12px;
+  overflow-wrap: anywhere;
+}
+.tagline span,
+.action span {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.actions .yellow {
+  max-width: 57%;
+}
+.news-tile span {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+@media (max-width: 640px) {
+  .actions .yellow {
+    max-width: 100%;
+  }
 }

@@ -25,7 +25,7 @@ export const text = {
     version: 'Версия',
     unpack:
       'Распакуй весь архив в отдельную папку. Запусти Sector07.exe и оставь папку Sector07_Data рядом с ним.',
-    launch: 'Установи лаунчер, выбери папку игры и нажми «Установить». После загрузки нажми «Играть».',
+    launch: 'Сохрани лаунчер в удобной папке и запусти его. Нажми «Установить» или открой настройки и выбери «Из ZIP», если архив уже скачан. Затем нажми «Играть».',
     copied: 'Скопировано',
     copy: 'Скопировать SHA-256',
     checksum: 'Контрольная сумма SHA-256',
@@ -132,7 +132,7 @@ export const text = {
     unpack:
       'Extract the entire archive to a separate folder. Run Sector07.exe and keep Sector07_Data next to it.',
     launch:
-      'Install the launcher, select a game folder and click Install. Once the download finishes, click Play.',
+      'Save and run the portable launcher. Click Установить (Install) or select Из ZIP (From ZIP) in Settings if you have the archive. Then click Играть (Play). The launcher is in Russian.',
     copied: 'Copied',
     copy: 'Copy SHA-256',
     checksum: 'SHA-256 checksum',

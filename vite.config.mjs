@@ -1,6 +1,7 @@
 import { defineConfig, loadEnv } from 'vite'
 import { createReadStream, statSync, existsSync } from 'node:fs'
 import { isAbsolute } from 'node:path'
+import { presentation } from './scripts/presentation.mjs'
 import { readRelease, settings } from './scripts/release.mjs'
 
 // A loopback-only preview of an existing local build. Never part of dist or Pages.
@@ -53,6 +54,7 @@ export default defineConfig(({ command, mode, isPreview }) => {
     base,
     server: { host: '127.0.0.1', cors: false },
     define: {
+      __PRESENTATION__: JSON.stringify(presentation(process.cwd())),
       __RELEASE__: JSON.stringify(release),
       __LOCAL_SIZE__: JSON.stringify(file ? statSync(file).size : 0),
     },
