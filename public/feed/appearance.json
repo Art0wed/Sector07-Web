@@ -12,7 +12,7 @@
   },
   "launcher": {
     "accent": "#ffcb08",
-    "background": "#0c0e11",
+    "background": "#373e49",
     "cover": "media/hero.webp",
     "brightness": 100,
     "angled": true,
