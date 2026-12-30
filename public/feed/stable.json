@@ -9,10 +9,10 @@
     "exe": "Sector07.exe"
   },
   "launcher": {
-    "version": "1.2.1",
-    "url": "https://github.com/Art0wed/Sector07-Releases/releases/download/launcher-v1.2.1/Sector07Launcher.exe",
-    "sha256": "50d05788795eeeb371fb118597eb79eecd9a68418adcd110ed823cd114d19dc0",
-    "bytes": 11813888
+    "version": "1.3.0",
+    "url": "https://github.com/Art0wed/Sector07-Releases/releases/download/launcher-v1.3.0/Sector07Launcher.exe",
+    "sha256": "75cc6ff7fee5e3959d48a90f95b40621206abd7aab5ac9ebe9d36e81b53a96ce",
+    "bytes": 11872768
   },
   "newsId": "update-20"
 }
