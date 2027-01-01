@@ -334,7 +334,12 @@ function DownloadPanel({ t, lang }: { t: Labels; lang: Lang }) {
   const url = game?.url || base + 'local/Sector07-Windows-x64.zip'
   return (
     <div className="dialog-copy">
-      <div className="kicker">Windows x64 {release && ' / ' + t.version + ' ' + release.version}</div>
+      <div className="kicker">
+        Windows x64{' '}
+        {launcher
+          ? ' / ' + t.launcherLabel + ' ' + launcher.version
+          : release && ' / ' + t.version + ' ' + release.version}
+      </div>
       <h2 id="modal-title">{available ? t.download : t.install}</h2>
       {!available && <p className="notice">{t.pending}</p>}
       {!!localSize && <p>{t.local}</p>}
@@ -350,11 +355,12 @@ function DownloadPanel({ t, lang }: { t: Labels; lang: Lang }) {
       {available && (
         <a href={url} download className={launcher ? 'inline zip-link' : 'action yellow zip-link'}>
           <Download />
-          {t.zip} · {size} {lang === 'ru' ? 'ГБ' : 'GB'}
+          {t.zip}
+          {launcher && ' ' + release?.version} · {size} {lang === 'ru' ? 'ГБ' : 'GB'}
         </a>
       )}
       <h3>{t.archive}</h3>
-      <p>{t.unpack}</p>
+      <p>{launcher ? t.importZip : t.unpack}</p>
       {game && (
         <div className="checksum">
           <strong>{t.checksum}</strong>

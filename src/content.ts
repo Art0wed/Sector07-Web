@@ -6,6 +6,9 @@ export const text = {
     download: 'Скачать игру',
     install: 'Установка',
     launcher: 'Скачать лаунчер',
+    launcherLabel: 'Лаунчер',
+    importZip:
+      'ZIP содержит базовую версию. Чтобы получить обновления, в настройках лаунчера выбери «Из ZIP» и укажи архив.',
     watch: 'Геймплей',
     close: 'Закрыть',
     language: 'Язык',
@@ -25,7 +28,8 @@ export const text = {
     version: 'Версия',
     unpack:
       'Распакуй весь архив в отдельную папку. Запусти Sector07.exe и оставь папку Sector07_Data рядом с ним.',
-    launch: 'Сохрани лаунчер в удобной папке и запусти его. Нажми «Установить» или открой настройки и выбери «Из ZIP», если архив уже скачан. Затем нажми «Играть».',
+    launch:
+      'Запусти лаунчер и нажми «Установить». Для коопа дождитесь обновления игры на обоих ПК. Новогодний фон можно настроить в разделе «Моя ёлка».',
     copied: 'Скопировано',
     copy: 'Скопировать SHA-256',
     checksum: 'Контрольная сумма SHA-256',
@@ -112,6 +116,9 @@ export const text = {
     download: 'Download game',
     install: 'Installation',
     launcher: 'Get launcher',
+    launcherLabel: 'Launcher',
+    importZip:
+      'The ZIP contains the base game. For updates, open launcher settings, choose Из ZIP (From ZIP) and select the archive.',
     watch: 'Gameplay',
     close: 'Close',
     language: 'Language',
@@ -132,7 +139,7 @@ export const text = {
     unpack:
       'Extract the entire archive to a separate folder. Run Sector07.exe and keep Sector07_Data next to it.',
     launch:
-      'Save and run the portable launcher. Click Установить (Install) or select Из ZIP (From ZIP) in Settings if you have the archive. Then click Играть (Play). The launcher is in Russian.',
+      'Run the launcher and click Установить (Install). For co-op, update the game on both PCs. Open Моя ёлка (My tree) to decorate your winter background.',
     copied: 'Copied',
     copy: 'Copy SHA-256',
     checksum: 'SHA-256 checksum',
